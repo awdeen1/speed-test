@@ -1,0 +1,11 @@
+words = ["for", "it", "book", "chair", "their", "mirror", "phone", "zone", "bone", "broth", "mark",
+         "shark", "water", "sea", "land", "the", "computer", "alabama", "monitor", "choice",
+         "python", "land", "tree", 'red', "blue", "orange", "because", "if", "when", "banana",
+         "apple", "desk", "stars", "blue", "sky", "lost", "wind", "tornado", "than", "due",
+         "to", "why", "he", "she", "they", "vinyl", "paint", "car", "truck", "wheel", "engine",
+         "danger", "outlet", "sleep", "notebook", "backpack", "pencil", "case", "fire",
+         "function", "train", "plane", "light", "darkness", "fallen", "down", "ran", "trip",
+         "jump", "hand", "foot", "far", "close", "alaska", "cold", "penguin", "lion", "queen",
+         "kind", "wine", "beer", "soda", "fart", "poop", "cord", "choke", "alarm", "fear", "fisher",
+         "memory", "the", "the", "if", "if", "it", "it", "a", "a", "a", "yoda", "monkey",
+         "custard", "burger", "cheese", "eye", "ear", "nose"]
